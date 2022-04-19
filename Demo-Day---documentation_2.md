@@ -20,7 +20,11 @@ Acolher e gerar segurança nos usuários através da informação e desmistifica
 Ser referência mundial no encorajamento dos jovens à viajar, diminuindo a falta de informação e organizando-a de forma acessível em uma única plataforma.
 
 ### Valores
-Temos como filosofia a informação e motivação do jovem, lutando sempre por sua liberdade e evolução com transparência e de forma acessível.
++ informação;
++ motivação;
++ liberdade;
++ transparência;
++ acessibilidade.
 
 ## Personalidade 🎭
 
@@ -31,12 +35,6 @@ Para a personalidade do projeto, depois de discussões e sugestões, concordamos
 Para a pesquisa de campo, concordamos que o método mais prático de obter dados seria através das redes sociais, por esse motivo, criamos um formulário online através da ferramenta Google forms e compartilhamos em todas as nossas redes sociais. O objetivo era confirmar e fundamentar as informações do projetos, já tínhamos uma noção do que esperar do projeto mas gostaríamos de fundamentar e documentar o resultado.
 
 ## Análise de dados 📈
-
-+ informação;
-+ motivação;
-+ liberdade;
-+ transparência;
-+ acessibilidade.
 
 Tivemos 91 respostas, das quais:
 * 69,3% responderam ter interesse em intercâmbio ( em uma escala de 0 a 10 responderam que se interessam entre 8 e 10).
