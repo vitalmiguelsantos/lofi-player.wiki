@@ -14,7 +14,7 @@ A cor principal do projeto são tons de azul, segundo pesquisas, essas cores rem
 ## Missão, Visão e Valores 📝
 
 ### Missão
-Acolher e gerar segurança nos usuários através da informação e desmistificação de mitos e inseguranças em relação ao exterior.
+Acolher e gerar segurança nos usuários através da informação e desmistificação de mitos e inseguranças em relação à vida no exterior.
 
 ### Visão 
 Ser referência mundial no encorajamento dos jovens à viajar, diminuindo a falta de informação e organizando-a de forma acessível em uma única plataforma.
@@ -32,7 +32,11 @@ Para a pesquisa de campo, concordamos que o método mais prático de obter dados
 
 ## Análise de dados 📈
 
-A análise de dados estatísticos e também da pesquisa de campo confirmaram que os principais motivos para o abismo entre os jovens e o intercâmbios são: falta de dinheiro, falta de informação e insegurança.
++ informação;
++ motivação;
++ liberdade;
++ transparência;
++ acessibilidade.
 
 Tivemos 91 respostas, das quais:
 * 69,3% responderam ter interesse em intercâmbio ( em uma escala de 0 a 10 responderam que se interessam entre 8 e 10).
